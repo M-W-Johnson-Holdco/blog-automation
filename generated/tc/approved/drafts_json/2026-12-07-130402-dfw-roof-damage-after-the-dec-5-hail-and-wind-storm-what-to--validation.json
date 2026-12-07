@@ -257,7 +257,14 @@
     "recycled_by": null,
     "revision_mode": "",
     "revision_mode_reason": "",
-    "feedback": []
+    "feedback": [],
+    "psai": {
+      "status": "published",
+      "published_at": "2026-12-07T13:19:21.887860+00:00",
+      "blog_id": "78q9k5aax",
+      "url": "/blog/dfw-roof-damage-after-the-dec-5-hail-and-wind-storm-what-to-inspect-now/",
+      "published_by": "U059KMJ0Q1H"
+    }
   },
   "ci_run_id": "47825904950"
 }
