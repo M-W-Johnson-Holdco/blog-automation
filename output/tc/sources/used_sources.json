@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-23T14:21:52.150098+00:00",
-  "source_count": 10,
+  "updated_at": "2026-12-07T13:18:37.787482+00:00",
+  "source_count": 12,
   "sources": [
     {
       "url": "https://www.cbsnews.com/texas/video/hail-wind-damage-across-for-some-parts-of-north-texas-possible/",
@@ -119,6 +119,30 @@
       "first_used_at": "2026-11-23T14:21:52.149959+00:00",
       "last_used_at": "2026-11-23T14:21:52.149959+00:00",
       "last_draft_path": "generated/tc/approved/drafts_md/2026-11-23-131228-did-state-farm-underpay-your-dallas-hail-damage-claim.md",
+      "last_runner": "blog_automation.pipeline.approve_listen",
+      "use_count": 1
+    },
+    {
+      "url": "https://www.dallasnews.com/news/weather/article/dallas-weather-tornadoes-large-hail-possible-22556798.php",
+      "normalized_url": "https://dallasnews.com/news/weather/article/dallas-weather-tornadoes-large-hail-possible-22556798.php",
+      "domain": "dallasnews.com",
+      "title": "Tornadoes, large hail possible as severe storms threaten North Texas Saturday. Here's the timeline - Dallas News",
+      "strategy_cluster": "storm_damage",
+      "first_used_at": "2026-12-07T13:18:37.787354+00:00",
+      "last_used_at": "2026-12-07T13:18:37.787354+00:00",
+      "last_draft_path": "generated/tc/approved/drafts_md/2026-12-07-130402-dfw-roof-damage-after-the-dec-5-hail-and-wind-storm-what-to-.md",
+      "last_runner": "blog_automation.pipeline.approve_listen",
+      "use_count": 1
+    },
+    {
+      "url": "https://www.fox4news.com/news/dallas-weather-severe-storms-tornado-dec-4",
+      "normalized_url": "https://fox4news.com/news/dallas-weather-severe-storms-tornado-dec-4",
+      "domain": "fox4news.com",
+      "title": "Dallas Weather: Severe storms Saturday could bring tornadoes, large hail - FOX 4 News Dallas-Fort Worth",
+      "strategy_cluster": "storm_damage",
+      "first_used_at": "2026-12-07T13:18:37.787354+00:00",
+      "last_used_at": "2026-12-07T13:18:37.787354+00:00",
+      "last_draft_path": "generated/tc/approved/drafts_md/2026-12-07-130402-dfw-roof-damage-after-the-dec-5-hail-and-wind-storm-what-to-.md",
       "last_runner": "blog_automation.pipeline.approve_listen",
       "use_count": 1
     }
