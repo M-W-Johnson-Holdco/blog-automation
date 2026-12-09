@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-10-12T14:05:57.614364+00:00",
-  "source_count": 7,
+  "updated_at": "2026-12-09T13:10:17.114758+00:00",
+  "source_count": 9,
   "sources": [
     {
       "url": "https://www.cbs46.com/2026/01/10/live-updates-tornado-watch-issued-west-georgia-counties-cold-front-moves",
@@ -83,6 +83,30 @@
       "first_used_at": "2026-10-12T14:05:57.614191+00:00",
       "last_used_at": "2026-10-12T14:05:57.614191+00:00",
       "last_draft_path": "generated/peachtree/approved/drafts_md/2026-10-12-120512-tree-hits-your-roof-in-metro-atlanta-what-to-do-next.md",
+      "last_runner": "blog_automation.pipeline.approve_listen",
+      "use_count": 1
+    },
+    {
+      "url": "https://www.wsbtv.com/news/local/roof-ripped-off-home-storms-move-through-north-georgia/UU43D3TC3NAUPCHEVHI3I57GFM",
+      "normalized_url": "https://wsbtv.com/news/local/roof-ripped-off-home-storms-move-through-north-georgia/UU43D3TC3NAUPCHEVHI3I57GFM",
+      "domain": "wsbtv.com",
+      "title": "Roof ripped off home as storms move through north Georgia",
+      "strategy_cluster": "storm_damage",
+      "first_used_at": "2026-12-09T13:10:17.114568+00:00",
+      "last_used_at": "2026-12-09T13:10:17.114568+00:00",
+      "last_draft_path": "generated/peachtree/approved/drafts_md/2026-12-09-130445-what-to-do-after-a-north-georgia-storm-rips-off-your-roof.md",
+      "last_runner": "blog_automation.pipeline.approve_listen",
+      "use_count": 1
+    },
+    {
+      "url": "https://www.fox5atlanta.com/news/cartersville-storm-damage-church-roof-blown-off-near-sugar-valley-road",
+      "normalized_url": "https://fox5atlanta.com/news/cartersville-storm-damage-church-roof-blown-off-near-sugar-valley-road",
+      "domain": "fox5atlanta.com",
+      "title": "Cartersville storm damage: Church roof blown off near Sugar Valley Road | FOX 5 Atlanta",
+      "strategy_cluster": "storm_damage",
+      "first_used_at": "2026-12-09T13:10:17.114568+00:00",
+      "last_used_at": "2026-12-09T13:10:17.114568+00:00",
+      "last_draft_path": "generated/peachtree/approved/drafts_md/2026-12-09-130445-what-to-do-after-a-north-georgia-storm-rips-off-your-roof.md",
       "last_runner": "blog_automation.pipeline.approve_listen",
       "use_count": 1
     }
