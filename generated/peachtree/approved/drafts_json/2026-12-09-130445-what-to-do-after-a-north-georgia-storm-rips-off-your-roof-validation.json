@@ -255,7 +255,14 @@
     "recycled_by": null,
     "revision_mode": "",
     "revision_mode_reason": "",
-    "feedback": []
+    "feedback": [],
+    "psai": {
+      "status": "published",
+      "published_at": "2026-12-09T13:10:56.663343+00:00",
+      "blog_id": "pmpzp6cpz",
+      "url": "/blog/what-to-do-after-a-north-georgia-storm-rips-off-your-roof/",
+      "published_by": "U059KMJ0Q1H"
+    }
   },
   "ci_run_id": "48307596667"
 }
