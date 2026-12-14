@@ -1,10 +1,10 @@
 {
-  "iso_week": "2026-W50",
-  "wednesday": {
-    "run_id": "48307596667",
+  "iso_week": "2026-W51",
+  "monday": {
+    "run_id": "49292043359",
     "status": "success",
-    "finished_at": "2026-12-09T13:04:50+00:00"
+    "finished_at": "2026-12-14T13:04:56+00:00"
   },
-  "draft_run_id": "48307596667",
-  "draft_archived_at": "2026-12-09T13:04:50+00:00"
+  "draft_run_id": "49292043359",
+  "draft_archived_at": "2026-12-14T13:04:56+00:00"
 }
