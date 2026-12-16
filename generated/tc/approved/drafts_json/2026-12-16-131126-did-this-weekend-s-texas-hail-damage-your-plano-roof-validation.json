@@ -249,7 +249,14 @@
     "recycled_by": null,
     "revision_mode": "",
     "revision_mode_reason": "",
-    "feedback": []
+    "feedback": [],
+    "psai": {
+      "status": "published",
+      "published_at": "2026-12-16T13:46:50.791013+00:00",
+      "blog_id": "0qtn3lcwz",
+      "url": "/blog/did-this-weekends-texas-hail-damage-your-plano-roof/",
+      "published_by": "U059KMJ0Q1H"
+    }
   },
   "ci_run_id": "49802516809"
 }
