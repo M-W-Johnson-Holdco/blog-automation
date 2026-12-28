@@ -253,7 +253,14 @@
     "recycled_by": null,
     "revision_mode": "",
     "revision_mode_reason": "",
-    "feedback": []
+    "feedback": [],
+    "psai": {
+      "status": "published",
+      "published_at": "2026-12-28T13:23:52.299004+00:00",
+      "blog_id": "of9begplj",
+      "url": "/blog/wind-or-water-spotting-roof-damage-after-atlantas-dec-23-storms/",
+      "published_by": "U059KMJ0Q1H"
+    }
   },
   "ci_run_id": "52300208733"
 }
