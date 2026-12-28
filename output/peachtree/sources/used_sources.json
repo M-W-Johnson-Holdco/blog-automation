@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-09T13:10:17.114758+00:00",
-  "source_count": 9,
+  "updated_at": "2026-12-28T13:21:36.692528+00:00",
+  "source_count": 11,
   "sources": [
     {
       "url": "https://www.cbs46.com/2026/01/10/live-updates-tornado-watch-issued-west-georgia-counties-cold-front-moves",
@@ -107,6 +107,30 @@
       "first_used_at": "2026-12-09T13:10:17.114568+00:00",
       "last_used_at": "2026-12-09T13:10:17.114568+00:00",
       "last_draft_path": "generated/peachtree/approved/drafts_md/2026-12-09-130445-what-to-do-after-a-north-georgia-storm-rips-off-your-roof.md",
+      "last_runner": "blog_automation.pipeline.approve_listen",
+      "use_count": 1
+    },
+    {
+      "url": "https://www.fox5atlanta.com/video/fmc-glooau6tcdqofzk6",
+      "normalized_url": "https://fox5atlanta.com/video/fmc-glooau6tcdqofzk6",
+      "domain": "fox5atlanta.com",
+      "title": "Heavy rain, flooding and severe storms for Wednesday | FOX 5 Atlanta",
+      "strategy_cluster": "storm_damage",
+      "first_used_at": "2026-12-28T13:21:36.692391+00:00",
+      "last_used_at": "2026-12-28T13:21:36.692391+00:00",
+      "last_draft_path": "generated/peachtree/approved/drafts_md/2026-12-28-130449-wind-or-water-spotting-roof-damage-after-atlanta-s-dec-23-st.md",
+      "last_runner": "blog_automation.pipeline.approve_listen",
+      "use_count": 1
+    },
+    {
+      "url": "https://www.fox5atlanta.com/news/severe-weather-possible-wednesday-height-holiday-travel",
+      "normalized_url": "https://fox5atlanta.com/news/severe-weather-possible-wednesday-height-holiday-travel",
+      "domain": "fox5atlanta.com",
+      "title": "Severe weather possible Wednesday at height of holiday travel | FOX 5 Atlanta",
+      "strategy_cluster": "storm_damage",
+      "first_used_at": "2026-12-28T13:21:36.692391+00:00",
+      "last_used_at": "2026-12-28T13:21:36.692391+00:00",
+      "last_draft_path": "generated/peachtree/approved/drafts_md/2026-12-28-130449-wind-or-water-spotting-roof-damage-after-atlanta-s-dec-23-st.md",
       "last_runner": "blog_automation.pipeline.approve_listen",
       "use_count": 1
     }
