@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T13:45:27.152523+00:00",
-  "source_count": 13,
+  "updated_at": "2026-12-28T13:20:48.656782+00:00",
+  "source_count": 15,
   "sources": [
     {
       "url": "https://www.cbsnews.com/texas/video/hail-wind-damage-across-for-some-parts-of-north-texas-possible/",
@@ -155,6 +155,30 @@
       "first_used_at": "2026-12-16T13:45:27.152351+00:00",
       "last_used_at": "2026-12-16T13:45:27.152351+00:00",
       "last_draft_path": "generated/tc/approved/drafts_md/2026-12-16-131126-did-this-weekend-s-texas-hail-damage-your-plano-roof.md",
+      "last_runner": "blog_automation.pipeline.approve_listen",
+      "use_count": 1
+    },
+    {
+      "url": "https://www.nbcdfw.com/weather/weather-experts/severe-storms-bring-hail-to-north-texas-deadly-tornado-to-southeast-texas-as-cold-weather-moves-in/4121270",
+      "normalized_url": "https://nbcdfw.com/weather/weather-experts/severe-storms-bring-hail-to-north-texas-deadly-tornado-to-southeast-texas-as-cold-weather-moves-in/4121270",
+      "domain": "nbcdfw.com",
+      "title": "Severe storms bring hail to NTX and deadly tornado to Southeast TX \u2013 NBC 5 Dallas-Fort Worth",
+      "strategy_cluster": "storm_damage",
+      "first_used_at": "2026-12-28T13:20:48.656599+00:00",
+      "last_used_at": "2026-12-28T13:20:48.656599+00:00",
+      "last_draft_path": "generated/tc/approved/drafts_md/2026-12-28-130430-golf-ball-to-baseball-hail-hit-denton-county-is-your-roof-da.md",
+      "last_runner": "blog_automation.pipeline.approve_listen",
+      "use_count": 1
+    },
+    {
+      "url": "https://www.fox4news.com/weather/texas-deadly-tornado-damaging-hail-snow-storm",
+      "normalized_url": "https://fox4news.com/weather/texas-deadly-tornado-damaging-hail-snow-storm",
+      "domain": "fox4news.com",
+      "title": "Tornado kills 1 in Texas as storm system also brings large hail, snow | FOX 4 Dallas-Fort Worth",
+      "strategy_cluster": "storm_damage",
+      "first_used_at": "2026-12-28T13:20:48.656599+00:00",
+      "last_used_at": "2026-12-28T13:20:48.656599+00:00",
+      "last_draft_path": "generated/tc/approved/drafts_md/2026-12-28-130430-golf-ball-to-baseball-hail-hit-denton-county-is-your-roof-da.md",
       "last_runner": "blog_automation.pipeline.approve_listen",
       "use_count": 1
     }
