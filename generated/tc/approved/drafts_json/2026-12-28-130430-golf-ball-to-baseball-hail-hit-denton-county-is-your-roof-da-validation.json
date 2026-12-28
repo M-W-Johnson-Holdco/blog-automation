@@ -254,7 +254,14 @@
     "recycled_by": null,
     "revision_mode": "",
     "revision_mode_reason": "",
-    "feedback": []
+    "feedback": [],
+    "psai": {
+      "status": "published",
+      "published_at": "2026-12-28T13:22:02.395749+00:00",
+      "blog_id": "68ti619ef",
+      "url": "/blog/golf-ball-to-baseball-hail-hit-denton-county-is-your-roof-damaged/",
+      "published_by": "U059KMJ0Q1H"
+    }
   },
   "ci_run_id": "52300208733"
 }
